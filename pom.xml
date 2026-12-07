@@ -584,10 +584,10 @@
         <udpqueue.version>0.2.12</udpqueue.version>
         <lavaplayer.version>2.2.7</lavaplayer.version>
         <youtube-source.version>1.18.2</youtube-source.version>
-        <logback.version>1.6.6</logback.version>
+        <logback.version>1.6.8</logback.version>
         <typesafe-config.version>1.4.10</typesafe-config.version>
         <jsoup.version>1.24.1</jsoup.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
         <hamcrest.version>3.0</hamcrest.version>
         <mockwebserver.version>5.5.1</mockwebserver.version>
         <flatlaf.version>3.8</flatlaf.version>
@@ -598,7 +598,7 @@
 
         <!-- Managed dependency versions -->
         <slf4j.version>2.0.20</slf4j.version>
-        <kotlin-stdlib.version>2.4.21</kotlin-stdlib.version>
+        <kotlin-stdlib.version>2.5.0</kotlin-stdlib.version>
         <jetbrains-annotations.version>26.1.0</jetbrains-annotations.version>
         <org-json.version>20260814</org-json.version>
         <rhino-engine.version>1.9.2</rhino-engine.version>
